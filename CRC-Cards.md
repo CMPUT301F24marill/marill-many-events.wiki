@@ -79,9 +79,87 @@
 | - contains facility information with getters and setters                                         | organizer                          | 
 | - Contains facility name                                                                           | administrator                  |
 | - linked to events                                                                                | Event                          |
+| - Provide facilities for event                                                                    | Event                          |
+| - Handle booking and availability of facilities                                                      | Event, Administrator                  |
+
 
 ### Authentication
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
 | - Validate entrant credentials (login)                                                             | Entrant, Database               |
 | - Handle account creation (sign-up)                                                                | Entrant, Database               |
+| - Manage entrant sessions (session tokens, logout)                                      | Session    |
+| - Provide password recovery functionality                                            | Email      |
+
+
+
+### UserProfile
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - Manage entrant profile details (name, email, profile picture, etc.)                   | Entrant, Database    |
+| - Upload or remove profile picture                                                   | Database          |
+| - Handle updates to personal information (e.g., email, phone number)                 | Database          |
+
+
+### Settings
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - Manage app settings (e.g., notification preferences, themes)                       | Entrant, Notification |
+| - Store and retrieve settings from local storage or database                         | Database          |
+| - Provide dark mode or light mode theme switching                                    | Entrant              |
+
+
+###Session
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - Manage entrant session tokens                                                         | Authentication    |
+| - Ensure session expiration and automatic logout                                     | Entrant, Authentication |
+| - Validate session state (active, expired)                                           | Entrant              |
+
+
+### Administrator
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - Assist with managing multiple events                                               | Event      |
+| - Manage facility booking and logistics                                              | Facility   |
+| - Track event-related budgets and expenses                                           | Event    |
+| - Ensure compliance with event guidelines                                            | Event      |
+
+
+
+### Organizer
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - Create and manage multiple events                                                  | Event      |
+| - Assign or remove event administrators                                              | Administrator     |
+| - Oversee the management of event details (name, date, location, etc.)               | Event, Facility |
+| - Monitor event registrations and waiting lists                                      | Event      |
+| - View and manage participant status (accepted, waiting, declined)                   | Event, Entrant |
+| - Handle facility booking requests for events                                        | Facility   |
+| - Generate event reports (attendance, feedback, cancellations)                       | Event, Facility |
+| - Communicate with entrants and administrators regarding event updates               | Notification |
+| - Manage post-event activities (e.g., feedback collection, data reporting)           | Notification |
+| - Ensure the smooth operation of events                                              | Administrator     |
+
+
+### Email
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - Send email notifications to entrants regarding event updates, invitations, and reminders | Notification, Event |
+| - Handle password recovery emails and account-related communications                | Authentication    |
+| - Send confirmation emails for event registrations and cancellations                | Event, Entrant |
+| - Manage email preferences for users (opt-in/opt-out of email notifications)        | Settings   |
+| - Track email delivery status and handle failures (e.g., undelivered, bounced)      | Notification |
+| - Provide email templates for various types of communications (invitations, reminders, updates) | Event, Notification |
+| - Support two-factor authentication via email (if applicable)                      | Authentication    |
+
+
+
+
+
