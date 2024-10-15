@@ -14,4 +14,9 @@
     <td>mackenz3</td>
     <td>MacKenzieLuong</td>
   </tr>
+<tr>
+    <td>Samuel Anderson</td>
+    <td>sja1</td>
+    <td>tasteylunch</td>
+  </tr>
 </table>
