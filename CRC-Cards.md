@@ -4,7 +4,7 @@
 | **Responsibilities**                                                                                  | **Collaborators**               |
 |-------------------------------------------------------------------------------------------------------|---------------------------------|
 | - Join or leave a waiting list                                                                         | Event                          |
-| - Provide and update personal information (name, email, profile picture, etc.)                         |UserProfile,                                     |                                 
+| - Provide and update personal information (name, email, profile picture, etc.)                         |UserProfile                                     |                                 
 | - Upload or remove profile picture                                                                     | Authentication           |                      
 | - Receive notifications about lottery results, event updates, and invitations                          | Notification                    |
 | - Accept or decline an event invitations                                                               |  Geolocation                          |
@@ -88,8 +88,8 @@
 ### Facility
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
-| - contains facility information with getters and setters                                         | organizer                          | 
-| - Contains facility name                                                                           | administrator                  |
+| - contains facility information with getters and setters                                         | Organizer                          | 
+| - Contains facility name                                                                           | Administrator                  |
 | - Associated to events in a list                                                                 | EventList                          |
 | - Provide facilities for event                                                                    |                           |
 | - Handle booking and availability of facilities                                                      |                    |
@@ -99,7 +99,7 @@
 ### Authentication
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
-| - Validate entrant credentials (login)                                                             | Entrant,                |
+| - Validate entrant credentials (login)                                                             | Entrant               |
 | - Handle account creation (sign-up)                                                                | Database               |
 | - Manage entrant sessions (session tokens, logout)                                      | Session    |
 
