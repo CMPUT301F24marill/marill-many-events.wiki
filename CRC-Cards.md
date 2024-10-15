@@ -10,7 +10,7 @@
 | - Accept or decline an event invitations                                                               |  Geolocation                          |
 | - Have a facility if entrant is an organiser                                                           |  Settings                          |
 | - View upcoming and past events                                                                        |   QRCode                         |
-| - View event details (date, location, participants)                                                    | Eventlist                      |
+| - View event details (date, location, participants)                                                    | EventList                      |
 | - Opt in or out of receiving notifications                                                             |           |
 | - Log in or log out of the app                                                                         |                   |                                                    
 | - View event details within the app by scanning QR code                                                 |     |
@@ -176,7 +176,7 @@
 | - Set event capacity and waiting list limits                                         | Geolocation      |
 | - View waiting list details and entrant locations                                    | Entrant  |
 | - Optionally enable or disable geolocation verification                              | Facility            |
-| - Draw replacements for cancelled entrants                                           |Eventlist          |
+| - Draw replacements for cancelled entrants                                           |EventList          |
 | - Send notifications to selected and cancelled entrants                              ||
 | - View lists of all selected and cancelled entrants                                  |                 |
 | - Manage their facility                                                               |                 |
