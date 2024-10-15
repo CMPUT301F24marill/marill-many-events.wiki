@@ -116,7 +116,8 @@
 |--------------------------------------------------------------------------------------|-------------------|
 | - Manage app settings (e.g., notification preferences, themes)                       | Entrant, Notification |
 | - Store and retrieve settings from local storage or database                         | Database          |
-| - Provide dark mode or light mode theme switching                                    | Entrant              |
+| - Manage opt-in/opt-out settings for notifications                                   | Notification             |
+
 
 
 ### Session
