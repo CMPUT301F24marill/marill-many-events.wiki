@@ -13,7 +13,10 @@
 | - View event details (date, location, participants)                                                    | Event                           |
 | - Opt in or out of receiving notifications                                                             | Notification, Settings          |
 | - Log in or log out of the app                                                                         | Authentication                  |                                                    
-  
+| - View event details within the app by scanning QR code                              | QRCode    |
+| - Receive another chance to participate if a selected entrant cancels                | Event, Notification |
+| - Be warned before joining a waiting list requiring geolocation                      | Geolocation |
+| - Register for an event by scanning a QR code                                                         |QRCode|
 
 
 
@@ -73,7 +76,10 @@
 | - Collect and verify the location of users when they join the waiting list                          | Entrant                        |
 | - Display a map view of where entrants joined from                                                  | Entrant                         | 
 | - Track and store geolocation data for event analytics                                              | Database                         |
-        
+| - Warn entrants about events requiring geolocation                                   | Entrant           |
+| - Provide geolocation-based event recommendations                                    | EventManager      |
+
+       
 
 ### Facility
 | **Responsibilities**                                                                               | **Collaborators**               |
@@ -130,6 +136,13 @@
 | - Manage facility booking and logistics                                              | Facility   |
 | - Track event-related budgets and expenses                                           | Event    |
 | - Ensure compliance with event guidelines                                            | Event      |
+| - Remove events that violate policies                                                | Event      |
+| - Remove profiles that violate policies                                              | UserProfile |
+| - Remove hashed QR code data                                                         | QRCode    |
+| - Browse events, profiles, and images                                                | Event, UserProfile |
+| - Remove facilities that violate app policy                                          | Facility  |
+
+
 
 
 
@@ -137,16 +150,15 @@
 
 | **Responsibilities**                                                                 | **Collaborators**  |
 |--------------------------------------------------------------------------------------|-------------------|
-| - Create and manage multiple events                                                  | Event      |
-| - Assign or remove event administrators                                              | Administrator     |
-| - Oversee the management of event details (name, date, location, etc.)               | Event, Facility |
-| - Monitor event registrations and waiting lists                                      | Event      |
-| - View and manage participant status (accepted, waiting, declined)                   | Event, Entrant |
-| - Handle facility booking requests for events                                        | Facility   |
-| - Generate event reports (attendance, feedback, cancellations)                       | Event, Facility |
-| - Communicate with entrants and administrators regarding event updates               | Notification |
-| - Manage post-event activities (e.g., feedback collection, data reporting)           | Notification |
-| - Ensure the smooth operation of events                                              | Administrator     |
+| - Create and manage events                                                           | Event      |
+| - Generate unique promotional QR codes for each event                                | QRCode     |
+| - Set event capacity and waiting list limits                                         | Event      |
+| - View waiting list details and entrant locations                                    | Entrant, Geolocation |
+| - Optionally enable or disable geolocation verification                              | Geolocation |
+| - Draw replacements for cancelled entrants                                           | Event      |
+| - Send notifications to selected and cancelled entrants                              | Notification |
+| - View lists of all selected and cancelled entrants                                  | Entrant, Notification |
+
 
 
 ### Email
@@ -159,7 +171,24 @@
 | - Manage email preferences for users (opt-in/opt-out of email notifications)        | Settings   |
 | - Track email delivery status and handle failures (e.g., undelivered, bounced)      | Notification |
 | - Provide email templates for various types of communications (invitations, reminders, updates) | Event, Notification |
-| - Support two-factor authentication via email (if applicable)                      | Authentication    |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
