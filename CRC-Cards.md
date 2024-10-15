@@ -4,9 +4,9 @@
 | **Responsibilities**                                                                                  | **Collaborators**               |
 |-------------------------------------------------------------------------------------------------------|---------------------------------|
 | - Join or leave a waiting list                                                                         | Event                          |
-| - Provide and update personal information (name, email, profile picture, etc.)                         |UserProfile                                     |                                 
+| - Provide and update personal information (name, email, profile picture, etc.)                         |UserProfile,                                     |                                 
 | - Upload or remove profile picture                                                                     | Authentication           |                      
-| - Receive notifications about lottery results, event updates, and invitations                          | Notification                    |
+| - Receive notifications about lottery results, event updates, and invitationsnin a list                          | NotificationList                    |
 | - Accept or decline an event invitations                                                               |  Geolocation                          |
 | - Have a facility if entrant is an organiser                                                           |  Settings                          |
 | - View upcoming and past events                                                                        |   QRCode                         |
@@ -61,17 +61,27 @@
 |  - Store and manage hash data of generated QR codes                                                    | Event                           |
 | - Provide event details when a QR code is scanned                                                      | Administrator                      |
 |                                                                                                    |Entrant                     | 
-|                                                                                                      |                       |
 
 
 ### Notification
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
 | - Send notifications to entrants about lottery results and messages from the organizer                 |Event                             |
-| - Allow entrants to opt out of receiving notifications                                              | Setting                         |
+| - Hold notification status, if its been viewed or not                                                | Setting                         |
 | - Notify organizers about cancellations and replacements                                            |Organizer                         |
-| - Manage notification preferences (email, push notifications, SMS)                                  | Setting                 |
+| - Manage notification preferences (email, push notifications, SMS)                                  | NotificationList                 |
 | - Notify entrants about changes to event status (acceptance, cancellation)                          | Entrant                  |
+| - Contain if notification is a lottery result or a message from the organizer                         |                   |
+
+### NotificationList
+| **Responsibilities**                                                                               | **Collaborators**               |
+|----------------------------------------------------------------------------------------------------|---------------------------------|
+| - Holds list of notifications                                                                       | Entrant                  |
+| - Allow entrants to opt out of receiving notifications                                              | Notification                    |
+| - Notify entrant of new notifications                                           |                         |
+| - Manage notification preferences (email, push notifications, SMS)                                  |                  |
+| - Remove viewed lottery results notifications                                  |                  |
+| - Check notifications if viewed                                  |                  |
 
 
 ### Geolocation
@@ -88,8 +98,8 @@
 ### Facility
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
-| - contains facility information with getters and setters                                         | Organizer                          | 
-| - Contains facility name                                                                           | Administrator                  |
+| - contains facility information with getters and setters                                         | organizer                          | 
+| - Contains facility name                                                                           | administrator                  |
 | - Associated to events in a list                                                                 | EventList                          |
 | - Provide facilities for event                                                                    |                           |
 | - Handle booking and availability of facilities                                                      |                    |
@@ -99,7 +109,7 @@
 ### Authentication
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
-| - Validate entrant credentials (login)                                                             | Entrant               |
+| - Validate entrant credentials (login)                                                             | Entrant,                |
 | - Handle account creation (sign-up)                                                                | Database               |
 | - Manage entrant sessions (session tokens, logout)                                      | Session    |
 
