@@ -4,7 +4,7 @@
 | **Responsibilities**                                                                                  | **Collaborators**               |
 |-------------------------------------------------------------------------------------------------------|---------------------------------|
 | - Join or leave a waiting list                                                                         | Event                          |
-| - Provide and update personal information (name, email, profile picture, etc.)                         |UserProfile,                                     |                                 
+| - Provide and update personal information (name, email, profile picture, etc.)                         |UserProfile                                     |                                 
 | - Upload or remove profile picture                                                                     | Authentication           |                      
 | - Receive notifications about lottery results, event updates, and invitations                          | Notification                    |
 | - Accept or decline an event invitations                                                               |  Geolocation                          |
@@ -89,8 +89,8 @@
 ### Facility
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
-| - contains facility information with getters and setters                                         | organizer                          | 
-| - Contains facility name                                                                           | administrator                  |
+| - contains facility information with getters and setters                                         | Organizer                          | 
+| - Contains facility name                                                                           | Administrator                  |
 | - linked to events                                                                                | EventList                          |
 | - Provide facilities for event                                                                    |                           |
 | - Handle booking and availability of facilities                                                      |                    |
@@ -100,7 +100,7 @@
 ### Authentication
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
-| - Validate entrant credentials (login)                                                             | Entrant,                |
+| - Validate entrant credentials (login)                                                             | Entrant                |
 | - Handle account creation (sign-up)                                                                | Database               |
 | - Manage entrant sessions (session tokens, logout)                                      | Session    |
 
@@ -156,7 +156,7 @@
 | - Set event capacity and waiting list limits                                         | Geolocation      |
 | - View waiting list details and entrant locations                                    | Entrant  |
 | - Optionally enable or disable geolocation verification                              | Notification |
-| - Draw replacements for cancelled entrants                                           | facility           |
+| - Draw replacements for cancelled entrants                                           | Facility           |
 | - Send notifications to selected and cancelled entrants                              | Eventlist            |
 | - View lists of all selected and cancelled entrants                                  |                 |
 | - Manage their facility                                                               |                 |
