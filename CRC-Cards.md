@@ -25,10 +25,10 @@
 | **Responsibilities**                                                                                  | **Collaborators**               |
 |-------------------------------------------------------------------------------------------------------|---------------------------------|
 | - Create and manage event details(name, date, location, etc)                                          | Facility                        |
-| - Add entrants to the waiting list                                                                    | Entrant                         |
+| - Manage the waiting list(add/remove entrants)                                                        | Entrant                         |
 | - Randomly select entrants for event participation(lottery system)                                    | Entrant                         |
 | - Handle cancellations and replacements                                                               | Entrant, Notification           |
-| - Generate QR code for event registration and check in                                                | QRCode                          |
+| - Allow organizers to publish event details and QR codes                                                | QRCode, Organizer                          |
 | - Track event statistics (capacity, attendees, cancellations, etc.)                                   | QRCode, Facility                |
 | - Manage post-event follow-up (feedback, notifications)                                               | Notification.                   |
 | - Display event information to entrants (details, updates)                                            | Entrant                         |
@@ -53,9 +53,9 @@
 ### QRCode
 | **Responsibilities**                                                                                  | **Collaborators**               |
 |-------------------------------------------------------------------------------------------------------|---------------------------------|
-| - Generate a unique code for each event                                                                | Event                           |
+| - Generate a unique QR code for each event                                                                | Event                           |
 | - Provide event details when a QR code is scanned                                                      | Event                          |
-| - Validate QR code during event check-in                                                               |Entrant, Event                     |
+| - Validate QR code during event check-in                                                               |Entrant, Event                     | - Store and manage hash data of generated QR codes                                                     |Event, Administrator|
 
 
 ### Notification
@@ -88,7 +88,7 @@
 | - Contains facility name                                                                           | administrator                  |
 | - linked to events                                                                                | Event                          |
 | - Provide facilities for event                                                                    | Event                          |
-| - Handle booking and availability of facilities                                                      | Event, Administrator                  |
+| - Handle booking and availability of facilities                                                      | Event, Organizer                  |
 
 
 ### Authentication
