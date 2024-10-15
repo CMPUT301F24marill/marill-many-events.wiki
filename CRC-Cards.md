@@ -4,7 +4,7 @@
 | **Responsibilities**                                                                                  | **Collaborators**               |
 |-------------------------------------------------------------------------------------------------------|---------------------------------|
 | - Join or leave a waiting list                                                                         | Event                          |
-| - Provide and update personal information (name, email, profile picture, etc.)                         |UserProfile                                     |                                 
+| - Provide and update personal information (name, email, profile picture, etc.)                         |UserProfile,                                     |                                 
 | - Upload or remove profile picture                                                                     | Authentication           |                      
 | - Receive notifications about lottery results, event updates, and invitations                          | Notification                    |
 | - Accept or decline an event invitations                                                               |  Geolocation                          |
@@ -13,9 +13,9 @@
 | - View event details (date, location, participants)                                                    | Eventlist                      |
 | - Opt in or out of receiving notifications                                                             |           |
 | - Log in or log out of the app                                                                         |                   |                                                    
-| - View event details within the app by scanning QR code                              |     |
-| - Receive another chance to participate if a selected entrant cancels                |  |
-| - Be warned before joining a waiting list requiring geolocation                      |  |
+| - View event details within the app by scanning QR code                                                 |     |
+| - Receive another chance to participate if a selected entrant cancels                                      |  |
+| - Be warned before joining a waiting list requiring geolocation                                            |  |
 | - Register for an event by scanning a QR code                                                         ||
 | - Can create a facility. This is how they become an organizer.                                                        ||
 
@@ -32,11 +32,12 @@
 | - Handle cancellations and replacements                                                               | Notification           |
 | - Allow organizers to publish event details and QR codes                                                | Organizer                          |
 | - Track event statistics (capacity, attendees, cancellations, etc.)                                   | Geolocation               |
-| - Manage post-event follow-up (feedback, notifications)                                               |                    |
+| - Manage post-event follow-up (feedback, notifications)                                               | Image                  |
 | - Display event information to entrants (details, updates)                                            ||
 | - Generate a unique QR code for each event                                                         |                          |
 | - Optionally create and hold geolocation location a                                                    |                          |          
-| - Track available capacity and status (full, open)                                                    |                          |
+| - Track available capacity and status (full, open)                                                    |                          |      
+| - Manage poster image                                                   |                          |
                               
 
 
@@ -73,8 +74,6 @@
 | - Notify entrants about changes to event status (acceptance, cancellation)                          | Entrant                  |
 
 
-
-
 ### Geolocation
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
@@ -89,9 +88,9 @@
 ### Facility
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
-| - contains facility information with getters and setters                                         | Organizer                          | 
-| - Contains facility name                                                                           | Administrator                  |
-| - linked to events                                                                                | EventList                          |
+| - contains facility information with getters and setters                                         | organizer                          | 
+| - Contains facility name                                                                           | administrator                  |
+| - Associated to events in a list                                                                 | EventList                          |
 | - Provide facilities for event                                                                    |                           |
 | - Handle booking and availability of facilities                                                      |                    |
 | - Delete associated events when deleted                                                     |                    |
@@ -100,7 +99,7 @@
 ### Authentication
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
-| - Validate entrant credentials (login)                                                             | Entrant                |
+| - Validate entrant credentials (login)                                                             | Entrant,                |
 | - Handle account creation (sign-up)                                                                | Database               |
 | - Manage entrant sessions (session tokens, logout)                                      | Session    |
 
@@ -110,7 +109,8 @@
 |--------------------------------------------------------------------------------------|-------------------|
 | - Manage entrant profile details (name, email, profile picture, etc.)                   | Entrant    |
 | - Upload or remove profile picture                                                   | Database        |
-| - Handle updates to personal information (e.g., email, phone number)                 |           |
+| - Associated with profile picture image                | Image         |
+| - Generated image deterministically based on username                |          |
 
 
 ### Settings
@@ -140,7 +140,7 @@
 | - Manage facility booking and logistics                                              | Facility   |
 | - Track event-related budgets and expenses                                           | UserProfile    |
 | - Ensure compliance with event guidelines                                            | QRCode        |
-| - Remove events that violate policies                                                |                |
+| - Remove events that violate policies                                                | ImageList        |
 | - Remove profiles that violate policies                                              |                 |
 | - Remove hashed QR code data                                                         |                 |
 | - Browse all events, profiles, and images                                                |                 |
@@ -163,6 +163,26 @@
 | - View list of events created for facility                                           |                 |
 | - Delete facility when deleted                                                       |                 |
 
+
+### Image
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - Hold Image                                                                       | ImageList      |
+| - Get entrants in event                                                                 | UserProfile    |
+| - Filter through entrants by invited, enrolled, cancelled, and waitlisted                  | Event    |
+| - Add self to overall image list when created                                              |       |
+| - Track if uploaded or generated deterministically                                         |       |
+| - Track if a poster or a profile picture                                            |       |
+| - Have access to associated event or userprofile                                         |       |
+
+### ImageList
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - Add and Remove Image                                                                 |Image      |
+| - Sort images by poster or profile picture                                                       |      |
+| - Replace deleted profile pictures with ones generated by profile username                        |      |
 
 ### Messagefragment
 
