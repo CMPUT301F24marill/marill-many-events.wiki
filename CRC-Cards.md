@@ -71,7 +71,9 @@
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
 | - Collect and verify the location of users when they join the waiting list                          | Entrant                        |
-| - Display a map view of where entrants joined from                                                  |                                |
+| - Display a map view of where entrants joined from                                                  | Entrant                         | 
+| - Track and store geolocation data for event analytics                                              | Database                         |
+        
 
 ### Facility
 | **Responsibilities**                                                                               | **Collaborators**               |
