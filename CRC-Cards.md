@@ -175,9 +175,9 @@
 | - Generate unique promotional QR codes for each event                                | QRCode     |
 | - Set event capacity and waiting list limits                                         | Geolocation      |
 | - View waiting list details and entrant locations                                    | Entrant  |
-| - Optionally enable or disable geolocation verification                              |  |
-| - Draw replacements for cancelled entrants                                           | Facility           |
-| - Send notifications to selected and cancelled entrants                              | Eventlist         |
+| - Optionally enable or disable geolocation verification                              | Facility            |
+| - Draw replacements for cancelled entrants                                           |Eventlist          |
+| - Send notifications to selected and cancelled entrants                              ||
 | - View lists of all selected and cancelled entrants                                  |                 |
 | - Manage their facility                                                               |                 |
 | - View list of events created for facility                                           |                 |
