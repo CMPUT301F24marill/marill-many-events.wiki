@@ -111,7 +111,7 @@
 | - Provide dark mode or light mode theme switching                                    | Entrant              |
 
 
-###Session
+### Session
 
 | **Responsibilities**                                                                 | **Collaborators**  |
 |--------------------------------------------------------------------------------------|-------------------|
