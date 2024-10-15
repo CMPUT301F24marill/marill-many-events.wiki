@@ -27,9 +27,9 @@
 | **Responsibilities**                                                                                  | **Collaborators**               |
 |-------------------------------------------------------------------------------------------------------|---------------------------------|
 | - Create and manage event details(name, date, location, etc)                                          | Facility                        |
-| - Manage the waiting list(add/remove entrants)                                                        | Entrant                         |
+| - Manage the waiting list(add/remove entrants)                                                        | EntrantList                        |
 | - Randomly select entrants for event participation(lottery system)                                    | QRCode                         |
-| - Handle cancellations and replacements                                                               | Notification           |
+| - Handle cancellations and replacements                                                               | Messagefragment          |
 | - Allow organizers to publish event details and QR codes                                                | Organizer                          |
 | - Track event statistics (capacity, attendees, cancellations, etc.)                                   | Geolocation               |
 | - Manage post-event follow-up (feedback, notifications)                                               | Image                  |
@@ -37,9 +37,16 @@
 | - Generate a unique QR code for each event                                                         |                          |
 | - Optionally create and hold geolocation location a                                                    |                          |          
 | - Track available capacity and status (full, open)                                                    |                          |      
-| - Manage poster image                                                   |                          |
+| - Manage poster image                                                   |                          | 
+| - Allow organizer to send messages to entrants                                                  |                          |
+| - Hold Entrant List                                                  |                          |
                               
-
+### EntrantList
+| **Responsibilities**                                                                                      | **Collaborators**               |
+|-----------------------------------------------------------------------------------------------------------|---------------------------------|
+| - Allow organizer to filter through entrants by wishlisted, enrolled, invited, and cancelled                             | Event                           |
+| - Hold Entrants and their status                                                                           | Entrant                 |
+| - Manage Entrant status                                                                          |                     |
 
 
 ### EventList
@@ -71,7 +78,10 @@
 | - Notify organizers about cancellations and replacements                                            |Organizer                         |
 | - Manage notification preferences (email, push notifications, SMS)                                  | NotificationList                 |
 | - Notify entrants about changes to event status (acceptance, cancellation)                          | Entrant                  |
-| - Contain if notification is a lottery result or a message from the organizer                         |                   |
+| - Contain status if notification is a lottery result or a message from the organizer                         |                   |
+| - Hold Notification message if any                        |                   |
+| - Become viewed when opened                         |                   |
+
 
 ### NotificationList
 | **Responsibilities**                                                                               | **Collaborators**               |
@@ -109,8 +119,8 @@
 ### Authentication
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
-| - Validate entrant credentials (login)                                                             | Entrant,                |
-| - Handle account creation (sign-up)                                                                | Database               |
+| - Validate entrant credentials (Check device identification)                                                             | Entrant,                |
+| - Handle account creation (If username already exist)                                                                | Database               |
 | - Manage entrant sessions (session tokens, logout)                                      | Session    |
 
 ### UserProfile
@@ -165,9 +175,9 @@
 | - Generate unique promotional QR codes for each event                                | QRCode     |
 | - Set event capacity and waiting list limits                                         | Geolocation      |
 | - View waiting list details and entrant locations                                    | Entrant  |
-| - Optionally enable or disable geolocation verification                              | Notification |
+| - Optionally enable or disable geolocation verification                              |  |
 | - Draw replacements for cancelled entrants                                           | Facility           |
-| - Send notifications to selected and cancelled entrants                              | Eventlist            |
+| - Send notifications to selected and cancelled entrants                              | Eventlist         |
 | - View lists of all selected and cancelled entrants                                  |                 |
 | - Manage their facility                                                               |                 |
 | - View list of events created for facility                                           |                 |
@@ -201,3 +211,5 @@
 | - Window showing ui for organizer to send notifications to entrants in event   | Event      |
 | - Get entrants in event                                                           | Entrant     |
 | - Filter through entrants by invited, enrolled, cancelled, and waitlisted      | Organizer      |
+| - Create message Notification to send to entrants Notificationlist     | Notification      |
+|                                                                        | NotificationList      |
