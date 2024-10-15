@@ -1,1 +1,1 @@
-These are the CRC cards for our app.
+These are the CRC cards of our app.
