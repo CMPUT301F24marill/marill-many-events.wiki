@@ -123,7 +123,7 @@
 | - Handle account creation (If username already exist)                                                                |  Session                 |
 | - Manage entrant sessions (session tokens, logout)                                      | |
 
-### UserProfile
+### User
 
 | **Responsibilities**                                                                 | **Collaborators**  |
 |--------------------------------------------------------------------------------------|-------------------|
