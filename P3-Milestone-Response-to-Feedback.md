@@ -13,22 +13,22 @@
 
 We are now breaking down the user stories into separate requirements.  We were not clear about this before and have split it up into things that need to be done.
 
-**For the UI, generally you did a good job, but please find a better way to submit it with the changes I request for the next milestone. **
+**For the UI, generally you did a good job, but please find a better way to submit it with the changes I request for the next milestone.**
 
-We are splitting the UI in different sections/pages in Figma. We will also export it into the Git Repository as “chunks” with a header. It will be a markdown file instead of one giant png file.
+We are splitting the UI in different sections/pages in Figma. We will also export it into the Git Repository as “chunks” with a header. It will be a markdown file instead of one giant png file. It is now a markdown file. 
 
 **I could not find a mock for leaving an event (US 01.01.02).**
 
-We have added this in.
+We have added this in. It is visible in the UI Mock Up page.
 
 **For facilities, you should at least have a location as well as its name.**
 
-We have added a location for the facilities now. The location is visible when looking at facility details.
+We have added a location for the facilities now. When creating a facility, the user will be prompted to add both a facility name and location. The location is visible when looking at facility details.
 
 **Event creation should must be linked to a facility.**
 
-Event creation now has a facility input area. 
+Event creation now has a facility input area, relevant to question above.
 
 **No real issues with the CRC cards.**
 
-No changes to CRC cards for now. We will add more information if necessary.
+No changes to previous CRC cards for now. We added more classes, which are relevant to the generateQRCode and new fragments.
