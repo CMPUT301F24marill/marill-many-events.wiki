@@ -4,6 +4,31 @@ This is the UI mockups and story sequences of our app.
 ## Relevant to User
 
 ## Relevant to Organizer
+###Top area, same as user registration
+![image](https://github.com/user-attachments/assets/a9d3fc2d-7360-4f90-b368-35ce7a3880a5)
+
+### Left side of Organizer - consists of mainly event creation
+![image](https://github.com/user-attachments/assets/d9888597-0d5e-4ced-9036-fafe35bcf4bd)
+
+### Upper right side of Organizer - qr code and event details
+![image](https://github.com/user-attachments/assets/7248e650-35ab-4464-9fa4-303172bf0e32)
+
+### Middle Lower - Entrant Selection
+![image](https://github.com/user-attachments/assets/d1526c59-f17c-469a-a4d8-ed1730467085)
+
+### Middle- Geolocation
+![image](https://github.com/user-attachments/assets/0db6fb1a-eb95-43fa-a708-6c95d05fd8a6)
+
+
+### Right side - guest list and resample
+![image](https://github.com/user-attachments/assets/b04353a2-d5ff-4ab9-a3d5-6bd879422b94)
+![image](https://github.com/user-attachments/assets/7272fe0d-676f-4a16-ae2f-a3024446bb89)
+
+### Lower side - messaging Guests 
+![image](https://github.com/user-attachments/assets/5fe61391-a525-4db0-be80-0dffaf0018f4)
+
+
+
 
 ## Relevant to Admin
 
