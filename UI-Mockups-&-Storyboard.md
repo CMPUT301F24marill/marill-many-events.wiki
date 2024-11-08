@@ -3,6 +3,20 @@ This is the UI mockups and story sequences of our app.
 
 ## Relevant to User
 
+### Top part of user - logging in, profile creation, adding profile image, etc
+![image](https://github.com/user-attachments/assets/da20056b-ac67-4475-a631-2bfd6edeb352)
+
+### Middle part of user - qr code, event registration scanning
+
+![image](https://github.com/user-attachments/assets/1524914d-e33e-41f9-bd86-075f1de8cec2)
+
+### Bottom part of user - waiting list, getting notified
+![image](https://github.com/user-attachments/assets/629d7878-1464-49dd-b6a4-5e9135507b76)
+
+### Very Bottom - Turning into an Organizer through event creation 
+![image](https://github.com/user-attachments/assets/b06283b9-c916-4c35-ad17-191f196e305a)
+
+
 ### Full Image
 ![](https://github.com/CMPUT301F24marill/marill-many-events/blob/main/doc/UI_MockUp_P3_Full_User.png)
 
