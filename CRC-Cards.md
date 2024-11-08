@@ -213,3 +213,10 @@
 | - Filter through entrants by invited, enrolled, cancelled, and waitlisted      | Organizer      |
 | - Create message Notification to send to entrants Notificationlist     | Notification      |
 |                                                                        | NotificationList      |
+
+### generateQRcode
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - Generate a QR code bitmap from a document ID.  |       |
+|                                                                        |       |
