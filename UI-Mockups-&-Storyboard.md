@@ -3,6 +3,9 @@ This is the UI mockups and story sequences of our app.
 
 ## Relevant to User
 
+### Full Image
+![](https://github.com/CMPUT301F24marill/marill-many-events/blob/main/doc/UI_MockUp_P3_Full_User.png)
+
 ## Relevant to Organizer
 ### Top area, same as user registration
 ![image](https://github.com/user-attachments/assets/a9d3fc2d-7360-4f90-b368-35ce7a3880a5)
@@ -28,7 +31,7 @@ This is the UI mockups and story sequences of our app.
 ![image](https://github.com/user-attachments/assets/5fe61391-a525-4db0-be80-0dffaf0018f4)
 
 ### Full Image
-
+![](https://github.com/CMPUT301F24marill/marill-many-events/blob/main/doc/UI_MockUp_P3_Full_Organizer.png)
 
 
 ## Relevant to Admin
@@ -51,6 +54,7 @@ This is the UI mockups and story sequences of our app.
 
 
 ## Full Image
+![](https://github.com/CMPUT301F24marill/marill-many-events/blob/main/doc/UI_MockUp_P3_Full_Admin.png)
 
 
 # Archive
