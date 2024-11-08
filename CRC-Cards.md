@@ -218,5 +218,38 @@
 
 | **Responsibilities**                                                                 | **Collaborators**  |
 |--------------------------------------------------------------------------------------|-------------------|
-| - Generate a QR code bitmap from a document ID.  |       |
-|                                                                        |       |
+| - Generate a QR code bitmap from a document ID.  | CreateEventFragment      |
+|                                                                        |  EventDetailsFragment     |
+
+### CreateEventFragment
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - Allow the user to create an event |  Event     |
+|                                                                        |    Facility   |
+
+
+### EventDetailsFragment
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - Allow the user to view an event | Event      |
+|                                                                        |    Facility   |
+
+
+### NavbarFragment
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - For navigating between different sections of the application  |   NavbarListener    |
+| - Handles user interactions with the navigation bar and communicates with the parent activity               |       |
+
+### RegistrationFragment
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - responsible for user registration and profile update functionalities  | User  |
+| - provides a form for users to input their details, upload a profile picture   |    Image   |
+| - stores the information in Firebase Firestore and Firebase Storage ||
+
+
