@@ -4,7 +4,7 @@ This is the UI mockups and story sequences of our app.
 ## Relevant to User
 
 ## Relevant to Organizer
-###Top area, same as user registration
+### Top area, same as user registration
 ![image](https://github.com/user-attachments/assets/a9d3fc2d-7360-4f90-b368-35ce7a3880a5)
 
 ### Left side of Organizer - consists of mainly event creation
@@ -27,11 +27,20 @@ This is the UI mockups and story sequences of our app.
 ### Lower side - messaging Guests 
 ![image](https://github.com/user-attachments/assets/5fe61391-a525-4db0-be80-0dffaf0018f4)
 
+### Full Image
 
 
 
 ## Relevant to Admin
 
+### Top Half - Editing other profiles
+
+![image](https://github.com/user-attachments/assets/9f70c80c-b39f-4101-81b9-957f45a69d1a)
+
+### Bottom Half - Viewing all images, editing and deleting profiles, events, qr data
+![image](https://github.com/user-attachments/assets/8f23f22c-14b1-405d-807a-50a8d39d1350)
+
+### Full Image
 
 ## Changes
 
