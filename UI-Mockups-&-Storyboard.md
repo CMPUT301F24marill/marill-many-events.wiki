@@ -12,6 +12,8 @@ This is the UI mockups and story sequences of our app.
 
 ### Bottom part of user - waiting list, getting notified
 ![image](https://github.com/user-attachments/assets/629d7878-1464-49dd-b6a4-5e9135507b76)
+![image](https://github.com/user-attachments/assets/ddfa4d47-06ca-4981-a03e-82a1a514324f)
+
 
 ### Very Bottom - Turning into an Organizer through event creation 
 ![image](https://github.com/user-attachments/assets/b06283b9-c916-4c35-ad17-191f196e305a)
