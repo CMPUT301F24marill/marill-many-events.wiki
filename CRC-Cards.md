@@ -250,6 +250,38 @@
 |--------------------------------------------------------------------------------------|-------------------|
 | - responsible for user registration and profile update functionalities  | User  |
 | - provides a form for users to input their details, upload a profile picture   |    Image   |
-| - stores the information in Firebase Firestore and Firebase Storage ||
+| - stores the information in Firebase Firestore and Firebase Storage |ProfilePictureGenerator|
+
+### FirebaseEvents
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - responsible for creating, loading, and deleting events in firestore  | Events|
+| - serves as a connection between firebase and events   |    FirebaseFirestore|
+
+### FirebaseFacilityRegistration
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - responsible for registering, updating, and loading events in firestore  | Facility|
+| - serves as a connection between firebase and events   |    FirebaseFirestore|
+
+### ProfilePictureGenerator
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - responsible for generating a deterministic image for users without profile  | RegistrationFragment|
+| - serves as a connection between firebase and events   |    |
+
+
+
+
+
+
+
+
+
+
+
 
 
