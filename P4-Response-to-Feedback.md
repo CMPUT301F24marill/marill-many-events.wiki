@@ -4,13 +4,19 @@
 * The code is organized quite well, and I can find the parts for each of the completed user
 stories.
 
+We have all the User stories implemented, it is seen in the project board. Code is organized similarly as our previous milestone.
+
 ## Testing:
 * Very minimal testing is present. More are needed.
 * The tests that are included are appropriate for the UI testing, but testing of getters and
 setters is not required.
 
+We have added more tests.
+
 ## UI Mocks and Storyboards:
 * Both were updated for this milestone with my feedback from the previous milestone.
+
+We followed similar UI as our mock up and did not feel the need to update it from the previous milestone. CRC cards are updated.
 
 ## Documentation:
 * Excellent documentation on the model classes.
