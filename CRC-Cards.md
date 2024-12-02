@@ -255,6 +255,21 @@
 | - shows event details like name, location, capacity, start and end dates   |    GenerateQrCode|
 | - generates qr code hash data for events |ProfilePictureGenerator|
 
+### EntrantDrawActivity
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - handles the logic for selecting random entrants from a waitlist. | Event|
+| - stored the selected entrants in Firestore for a specific event   |    Entrant|
+|  |Firestore|
+
+
+### MapFragment
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - A fragment that displays a map with GeoPoint markers.  | Event|
+| - invoked from either the user's waitlist or the organizer's event list to show event locations.|    Geolocation|
 
 
 
