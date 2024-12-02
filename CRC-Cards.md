@@ -129,9 +129,9 @@
 |--------------------------------------------------------------------------------------|-------------------|
 | - Manage entrant profile details (name, email, profile picture, etc.)                   | Entrant    |
 | - Upload or remove profile picture                                                   |Image          |
-| - Associated with profile picture image                | |
-| - Generated image deterministically based on username                |          |
-| - has a boolean to determine if a user is an organizer or an administrator.                |          |
+| - Associated with profile picture image                | QrCode|
+| - Generated image deterministically based on username                |      Facility    |
+| - has a boolean to determine if a user is an organizer or an administrator.                |      Event    |
 | - if a user is an organizer or an administrator, the user has other abilities restricted to non organizers or non administrators.                |          |
 
 
@@ -155,23 +155,6 @@
 | - Ensure session expiration and automatic logout                                     | Entrant         |
 | - Validate session state (active, expired)                                           |                |
 
-
-
-### Organizer
-
-| **Responsibilities**                                                                 | **Collaborators**  |
-|--------------------------------------------------------------------------------------|-------------------|
-| - Create and manage events under facilities                                          | Event      |
-| - Generate unique promotional QR codes for each event                                | QRCode     |
-| - Set event capacity and waiting list limits                                         | Geolocation      |
-| - View waiting list details and entrant locations                                    | Entrant  |
-| - Optionally enable or disable geolocation verification                              | Facility            |
-| - Draw replacements for cancelled entrants                                           |EventList          |
-| - Send notifications to selected and cancelled entrants                              ||
-| - View lists of all selected and cancelled entrants                                  |                 |
-| - Manage their facility                                                               |                 |
-| - View list of events created for facility                                           |                 |
-| - Delete facility when deleted                                                       |                 |
 
 
 ### Image
