@@ -30,7 +30,7 @@
 | - Manage the waiting list(add/remove entrants)                                                        | EntrantList                        |
 | - Randomly select entrants for event participation(lottery system)                                    | QRCode                         |
 | - Handle cancellations and replacements                                                               | Messagefragment          |
-| - Allow organizers to publish event details and QR codes                                                | Organizer                          |
+| - Allow organizers to publish event details and QR codes                                                | User|
 | - Track event statistics (capacity, attendees, cancellations, etc.)                                   | Geolocation               |
 | - Manage post-event follow-up (feedback, notifications)                                               | Image                  |
 | - Display event information to entrants (details, updates)                                            ||
@@ -66,7 +66,7 @@
 | **Responsibilities**                                                                                  | **Collaborators**               |
 |-------------------------------------------------------------------------------------------------------|---------------------------------|
 |  - Store and manage hash data of generated QR codes                                                    | Event                           |
-| - Provide event details when a QR code is scanned                                                      | Administrator                      |
+| - Provide event details when a QR code is scanned                                                      | User|
 |                                                                                                    |Entrant                     | 
 
 
@@ -75,7 +75,7 @@
 |----------------------------------------------------------------------------------------------------|---------------------------------|
 | - Send notifications to entrants about lottery results and messages from the organizer                 |Event                             |
 | - Hold notification status, if its been viewed or not                                                | Setting                         |
-| - Notify organizers about cancellations and replacements                                            |Organizer                         |
+| - Notify organizers about cancellations and replacements                                            |User|
 | - Manage notification preferences (email, push notifications, SMS)                                  | NotificationList                 |
 | - Notify entrants about changes to event status (acceptance, cancellation)                          | Entrant                  |
 | - Contain status if notification is a lottery result or a message from the organizer                         |                   |
@@ -108,8 +108,8 @@
 ### Facility
 | **Responsibilities**                                                                               | **Collaborators**               |
 |----------------------------------------------------------------------------------------------------|---------------------------------|
-| - contains facility information with getters and setters                                         | Organizer                          | 
-| - Contains facility name                                                                           | Administrator                  |
+| - contains facility information with getters and setters                                         | Event| 
+| - Contains facility name                                                                           | User|
 | - Associated to events in a list                                                                 | EventList                          |
 | - Provide facilities for event                                                                    |                           |
 | - Handle booking and availability of facilities                                                      |                    |
@@ -183,7 +183,7 @@
 |--------------------------------------------------------------------------------------|-------------------|
 | - Window showing ui for organizer to send notifications to entrants in event   | Event      |
 | - Get entrants in event                                                           | Entrant     |
-| - Filter through entrants by invited, enrolled, cancelled, and waitlisted      | Organizer      |
+| - Filter through entrants by invited, enrolled, cancelled, and waitlisted      | User|
 | - Create message Notification to send to entrants Notificationlist     | Notification      |
 |                                                                        | NotificationList      |
 
@@ -270,6 +270,7 @@
 |--------------------------------------------------------------------------------------|-------------------|
 | - A fragment that displays a map with GeoPoint markers.  | Event|
 | - invoked from either the user's waitlist or the organizer's event list to show event locations.|    Geolocation|
+| |User|
 
 
 
