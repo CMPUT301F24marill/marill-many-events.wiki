@@ -131,6 +131,10 @@
 | - Upload or remove profile picture                                                   |Image          |
 | - Associated with profile picture image                | |
 | - Generated image deterministically based on username                |          |
+| - has a boolean to determine if a user is an organizer or an administrator.                |          |
+| - if a user is an organizer or an administrator, the user has other abilities restricted to non organizers or non administrators.                |          |
+
+
 
 
 ### Settings
@@ -152,20 +156,6 @@
 | - Validate session state (active, expired)                                           |                |
 
 
-### Administrator
-
-| **Responsibilities**                                                                 | **Collaborators**  |
-|--------------------------------------------------------------------------------------|-------------------|
-| - Assist with managing multiple eventswithin a facility                               | Event      |
-| - Manage facility booking and logistics                                              | Facility   |
-| - Track event-related budgets and expenses                                           | UserProfile    |
-| - Ensure compliance with event guidelines                                            | QRCode        |
-| - Remove events that violate policies                                                | ImageList        |
-| - Remove profiles that violate policies                                              |                 |
-| - Remove hashed QR code data                                                         |                 |
-| - Browse all events, profiles, and images                                                |                 |
-| - Remove facilities that violate app policy                                          |             |
-| - Be able to remove events, facilities, profiles, and images                          |                |
 
 ### Organizer
 
@@ -274,6 +264,13 @@
 | - serves as a connection between firebase and events   |    |
 
 
+### AdminEventDetailsFragment
+
+| **Responsibilities**                                                                 | **Collaborators**  |
+|--------------------------------------------------------------------------------------|-------------------|
+| - responsible for displaying the details of a selected event.  | Event|
+| - shows event details like name, location, capacity, start and end dates   |    GenerateQrCode|
+| - generates qr code hash data for events |ProfilePictureGenerator|
 
 
 
